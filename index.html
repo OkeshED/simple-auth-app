@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Auth App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Firebase Authentication</h1>
+
+    <!-- Name Input -->
+    <input type="text" id="name" placeholder="Enter Name">
+    <br><br>
+
+    <!-- Email Input -->
+    <input type="email" id="email" placeholder="Enter Email">
+    <br><br>
+
+    <!-- Password Input -->
+    <input type="password" id="password" placeholder="Enter Password">
+    <br><br>
+
+    <!-- Buttons -->
+    <button onclick="signup()">Sign Up</button>
+
+    <button onclick="login()">Login</button>
+
+    <br><br>
+
+    <!-- Success/Error Messages -->
+    <p id="message"></p>
+
+    <!-- Home Section -->
+    <div id="home" style="display:none;">
+        <h2 id="welcome"></h2>
+
+        <button onclick="logout()">Logout</button>
+    </div>
+
+    <!-- JavaScript -->
+    <script type="module" src="app.js"></script>
+
+</body>
+</html>
